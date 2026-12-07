@@ -1,0 +1,17 @@
+# 核心：解密必需的
+pycryptodome>=3.20.0
+zstandard>=0.22.0
+
+# 语音转文字（可选，不用语音可不装）
+silk-python>=0.2.9
+sherpa-onnx>=1.10.0
+numpy>=1.26.0
+
+# 文档 / 图片解析（可选，默认不启用）
+# PyMuPDF>=1.24.0
+# pypdf>=4.0.0
+# python-docx>=1.1.0
+# openpyxl>=3.1.0
+# python-pptx>=0.6.23
+# av>=12.0.0
+# pillow>=10.0.0
